@@ -19,7 +19,7 @@
   "dependencies": {
     "@types/uuid": "^10.0.0",
     "@types/ws": "^8.5.14",
-    "ajv": "^8.17.1",
+    "ajv": "^8.18.0",
     "ajv-formats": "^3.0.1",
     "ocpp-ts": "^0.3.0",
     "redis": "^4.7.0",
